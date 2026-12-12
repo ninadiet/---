@@ -41,8 +41,8 @@
       "status": "active",
       "score": 51.1,
       "n": 29,
-      "used": 49,
-      "last_used": "2026-12-12",
+      "used": 50,
+      "last_used": "2026-12-13",
       "bench_reason": ""
     },
     {
@@ -52,8 +52,8 @@
       "status": "active",
       "score": 45.7,
       "n": 20,
-      "used": 35,
-      "last_used": "2026-12-11",
+      "used": 36,
+      "last_used": "2026-12-13",
       "bench_reason": ""
     },
     {
@@ -118,8 +118,8 @@
       "status": "active",
       "score": 53.5,
       "n": 23,
-      "used": 37,
-      "last_used": "2026-12-12",
+      "used": 38,
+      "last_used": "2026-12-13",
       "bench_reason": ""
     }
   ],
@@ -141,12 +141,12 @@
     "w_likes_nf": 0.35
   },
   "daily": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "ids": [
-      "hikaku",
       "urawaza",
-      "gyakubari"
+      "gyakubari",
+      "kazoe"
     ]
   },
-  "updated": "2026-12-12T15:32:32.682434+09:00"
+  "updated": "2026-12-13T05:38:06.293700+09:00"
 }
