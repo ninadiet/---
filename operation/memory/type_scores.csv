@@ -125,3 +125,6 @@ date,slot,type_id,views,likes,follower_attr,score,flags
 2026-12-10,1,urawaza,30,0,0.0,65.0,NO_FOLLOWER
 2026-12-10,2,gyakubari,9,0,0.0,65.0,NO_FOLLOWER
 2026-12-10,3,hikaku,18,1,0.0,82.5,NO_FOLLOWER
+2026-12-12,1,hikaku,0,0,0.0,0.0,NO_FOLLOWER
+2026-12-12,2,urawaza,0,0,0.0,0.0,NO_FOLLOWER
+2026-12-12,3,gyakubari,0,0,0.0,0.0,NO_FOLLOWER
