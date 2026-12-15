@@ -19,8 +19,8 @@
       "status": "active",
       "score": null,
       "n": 0,
-      "used": 1,
-      "last_used": "2026-10-12",
+      "used": 2,
+      "last_used": "2026-12-16",
       "bench_reason": ""
     },
     {
@@ -52,8 +52,8 @@
       "status": "active",
       "score": 52.2,
       "n": 21,
-      "used": 36,
-      "last_used": "2026-12-13",
+      "used": 37,
+      "last_used": "2026-12-16",
       "bench_reason": ""
     },
     {
@@ -74,8 +74,8 @@
       "status": "active",
       "score": 50.3,
       "n": 20,
-      "used": 38,
-      "last_used": "2026-12-15",
+      "used": 39,
+      "last_used": "2026-12-16",
       "bench_reason": ""
     },
     {
@@ -141,12 +141,12 @@
     "w_likes_nf": 0.35
   },
   "daily": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "ids": [
-      "shippai",
+      "kazoe",
       "hikaku",
-      "urawaza"
+      "bamen"
     ]
   },
-  "updated": "2026-12-15T19:48:14.431433+09:00"
+  "updated": "2026-12-16T00:06:12.810752+09:00"
 }
