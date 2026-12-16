@@ -52,8 +52,8 @@
       "status": "active",
       "score": 52.2,
       "n": 21,
-      "used": 37,
-      "last_used": "2026-12-16",
+      "used": 38,
+      "last_used": "2026-12-17",
       "bench_reason": ""
     },
     {
@@ -74,8 +74,8 @@
       "status": "active",
       "score": 53.9,
       "n": 21,
-      "used": 39,
-      "last_used": "2026-12-16",
+      "used": 40,
+      "last_used": "2026-12-17",
       "bench_reason": ""
     },
     {
@@ -107,8 +107,8 @@
       "status": "active",
       "score": 32.5,
       "n": 2,
-      "used": 2,
-      "last_used": "2026-10-13",
+      "used": 3,
+      "last_used": "2026-12-17",
       "bench_reason": ""
     },
     {
@@ -141,12 +141,12 @@
     "w_likes_nf": 0.35
   },
   "daily": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "ids": [
       "kazoe",
-      "hikaku",
-      "bamen"
+      "rensai",
+      "hikaku"
     ]
   },
-  "updated": "2026-12-16T15:33:20.609740+09:00"
+  "updated": "2026-12-17T05:38:04.346704+09:00"
 }
