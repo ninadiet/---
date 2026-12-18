@@ -19,8 +19,8 @@
       "status": "active",
       "score": 52.0,
       "n": 2,
-      "used": 3,
-      "last_used": "2026-12-18",
+      "used": 4,
+      "last_used": "2026-12-19",
       "bench_reason": ""
     },
     {
@@ -52,8 +52,8 @@
       "status": "active",
       "score": 51.0,
       "n": 23,
-      "used": 39,
-      "last_used": "2026-12-18",
+      "used": 40,
+      "last_used": "2026-12-19",
       "bench_reason": ""
     },
     {
@@ -96,8 +96,8 @@
       "status": "active",
       "score": 36.8,
       "n": 3,
-      "used": 3,
-      "last_used": "2026-10-31",
+      "used": 4,
+      "last_used": "2026-12-19",
       "bench_reason": ""
     },
     {
@@ -141,12 +141,12 @@
     "w_likes_nf": 0.35
   },
   "daily": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "ids": [
-      "shippai",
+      "bamen",
       "kazoe",
-      "bamen"
+      "hakken"
     ]
   },
-  "updated": "2026-12-19T03:07:11.056138+09:00"
+  "updated": "2026-12-19T05:37:56.569484+09:00"
 }
