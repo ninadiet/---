@@ -8,8 +8,8 @@
       "status": "active",
       "score": 29.8,
       "n": 3,
-      "used": 5,
-      "last_used": "2026-10-22",
+      "used": 6,
+      "last_used": "2026-12-24",
       "bench_reason": ""
     },
     {
@@ -74,8 +74,8 @@
       "status": "active",
       "score": 46.9,
       "n": 23,
-      "used": 41,
-      "last_used": "2026-12-23",
+      "used": 42,
+      "last_used": "2026-12-24",
       "bench_reason": ""
     },
     {
@@ -118,8 +118,8 @@
       "status": "active",
       "score": 44.3,
       "n": 25,
-      "used": 41,
-      "last_used": "2026-12-23",
+      "used": 42,
+      "last_used": "2026-12-24",
       "bench_reason": ""
     }
   ],
@@ -141,12 +141,12 @@
     "w_likes_nf": 0.35
   },
   "daily": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "ids": [
-      "urawaza",
-      "rensai",
-      "hikaku"
+      "toikake",
+      "hikaku",
+      "urawaza"
     ]
   },
-  "updated": "2026-12-24T04:35:46.228985+09:00"
+  "updated": "2026-12-24T05:38:02.517338+09:00"
 }
