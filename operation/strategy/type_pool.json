@@ -63,8 +63,8 @@
       "status": "active",
       "score": 34.7,
       "n": 18,
-      "used": 23,
-      "last_used": "2026-12-25",
+      "used": 24,
+      "last_used": "2026-12-27",
       "bench_reason": ""
     },
     {
@@ -74,8 +74,8 @@
       "status": "active",
       "score": 51.6,
       "n": 26,
-      "used": 44,
-      "last_used": "2026-12-26",
+      "used": 45,
+      "last_used": "2026-12-27",
       "bench_reason": ""
     },
     {
@@ -96,8 +96,8 @@
       "status": "active",
       "score": 48.1,
       "n": 5,
-      "used": 6,
-      "last_used": "2026-12-25",
+      "used": 7,
+      "last_used": "2026-12-27",
       "bench_reason": ""
     },
     {
@@ -141,12 +141,12 @@
     "w_likes_nf": 0.35
   },
   "daily": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "ids": [
-      "urawaza",
-      "bamen",
-      "hikaku"
+      "tejun",
+      "hikaku",
+      "hakken"
     ]
   },
-  "updated": "2026-12-27T03:04:36.422491+09:00"
+  "updated": "2026-12-27T05:37:58.963449+09:00"
 }
