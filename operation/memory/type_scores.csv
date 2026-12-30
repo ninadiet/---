@@ -166,3 +166,6 @@ date,slot,type_id,views,likes,follower_attr,score,flags
 2026-12-28,1,hikaku,8,0,0.0,26.0,NO_FOLLOWER
 2026-12-28,2,hakken,1,0,0.0,6.5,NO_FOLLOWER
 2026-12-28,3,tejun,1,0,0.0,5.4,NO_FOLLOWER
+2026-12-29,1,hakken,24,2,0.0,100.0,NO_FOLLOWER
+2026-12-29,2,tejun,9,0,0.0,58.5,NO_FOLLOWER
+2026-12-29,3,hikaku,1,0,0.0,5.9,NO_FOLLOWER
