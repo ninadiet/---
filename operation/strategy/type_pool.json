@@ -52,8 +52,8 @@
       "status": "active",
       "score": 39.9,
       "n": 26,
-      "used": 46,
-      "last_used": "2027-01-01",
+      "used": 47,
+      "last_used": "2027-01-02",
       "bench_reason": ""
     },
     {
@@ -96,8 +96,8 @@
       "status": "active",
       "score": 50.7,
       "n": 8,
-      "used": 12,
-      "last_used": "2027-01-01",
+      "used": 13,
+      "last_used": "2027-01-02",
       "bench_reason": ""
     },
     {
@@ -118,8 +118,8 @@
       "status": "active",
       "score": 46.1,
       "n": 28,
-      "used": 46,
-      "last_used": "2027-01-01",
+      "used": 47,
+      "last_used": "2027-01-02",
       "bench_reason": ""
     }
   ],
@@ -141,12 +141,12 @@
     "w_likes_nf": 0.35
   },
   "daily": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "ids": [
-      "urawaza",
       "kazoe",
-      "hakken"
+      "hakken",
+      "urawaza"
     ]
   },
-  "updated": "2027-01-01T05:37:54.054942+09:00"
+  "updated": "2027-01-02T05:38:13.458891+09:00"
 }
